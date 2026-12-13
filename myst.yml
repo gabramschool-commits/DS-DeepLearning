@@ -16,7 +16,7 @@ project:
     - name: Gabriel Mar Ramirez
       email: ramirez.gabrielmar0815@gmail.com
       url: https://github.com/gabramschool-commits
-  github: gabramschool-commits/ds-portfolio
+  github: gabramschool-commits/DS-DeepLearning
 
   # Notebooks render their saved outputs without re-execution.
   # Run notebooks locally before committing so outputs are saved.
@@ -40,7 +40,18 @@ site:
   options:
     style: assets/custom.css
     hide_authors: true
+    logo: assets/logo.svg
+    logo_dark: assets/logo-dark.svg
+    logo_text: Gabriel Mar Ramirez
+    logo_alt: Home
+    favicon: assets/favicon.png
+  parts:
+    # Shown at the bottom of every page. Also loads the site-wide extras
+    # (corner buddy, click sparks, progress bar) from assets/widgets.
+    footer: footer.md
   nav:
+    - title: Projects
+      url: /index-1
     - title: About
       url: /about
     - title: GitHub
